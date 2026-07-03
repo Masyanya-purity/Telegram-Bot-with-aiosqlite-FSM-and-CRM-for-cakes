@@ -13,4 +13,3 @@ A commercial asynchronous Telegram bot for cake ordering automation, built with 
 * Python 3.10+
 * aiogram 3.x (Async Telegram Bot Framework)
 * aiosqlite (Async SQLite wrapper)
-* 
